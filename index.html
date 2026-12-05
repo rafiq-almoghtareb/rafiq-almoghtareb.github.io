@@ -52,6 +52,17 @@ h2{font-size:28px;font-weight:900;text-align:center;margin-bottom:26px}
 .bottom{text-align:center;padding:50px 20px 40px}
 .bottom .cta{background:var(--navy);color:#fff;box-shadow:0 10px 26px rgba(31,42,108,.3)}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 40px}
+details{background:#fff;border-radius:18px;padding:16px 18px;margin-bottom:10px;box-shadow:0 4px 14px rgba(31,42,108,.07)}
+summary{font-weight:800;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--navy);font-weight:900;font-size:20px;line-height:1}
+details[open] summary:after{content:"\2212"}
+details p{color:var(--muted);font-size:14.5px;margin-top:8px}
+.faq{margin-top:54px}
+.about{margin-top:54px;text-align:center;background:#fff;border-radius:28px;padding:32px 22px;box-shadow:0 6px 20px rgba(31,42,108,.07)}
+.about h2{margin-bottom:12px}
+.about p{color:var(--muted);max-width:520px;margin:0 auto}
+.about b{display:block;color:var(--navy);font-size:18px;margin-top:14px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}.hero{padding-top:80px}}
 @media(prefers-reduced-motion:reduce){.arc,.needle{animation:none;stroke-dashoffset:0}.needle{transform:rotate(55deg)}}
 </style>
@@ -95,6 +106,18 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 40px}
     <div class="st"><i>٢</i><p>افتح الملف، ولو طلب منك الإذن اسمح بالتثبيت من المتصفح.</p></div>
     <div class="st"><i>٣</i><p>اضغط تثبيت وافتح رفيق المغترب.</p></div>
     <p class="note">لأجهزة أندرويد فقط</p>
+  </section>
+  <section class="faq" id="faq">
+    <h2>الأسئلة الشائعة</h2>
+    <details><summary>التطبيق مجاني؟</summary><p>أيوه، مجاني بالكامل.</p></details>
+    <details><summary>بياناتي فين؟</summary><p>بياناتك محفوظة على موبايلك بس. مفيش سيرفر ولا حساب.</p></details>
+    <details><summary>أركّبه إزاي؟</summary><p>حمّل الملف وافتحه. لو طلب منك الإذن، اسمح بالتثبيت من المتصفح، وبعدها اضغط تثبيت.</p></details>
+    <details><summary>يشتغل على أي جهاز؟</summary><p>لأجهزة أندرويد فقط.</p></details>
+  </section>
+  <section class="about" id="about">
+    <h2>من نحن</h2>
+    <p>رفيق المغترب تطبيق بسيط للمغتربين، يجمع مصروفك وأقساطك وجمعياتك وأكلك في مكان واحد.</p>
+    <b>سندك في الغربة</b>
   </section>
   <div class="bottom">
     <a class="cta" href="https://github.com/rafiq-almoghtareb/rafiq-almoghtareb.github.io/releases/latest/download/rafiq-almoghtareb.apk">حمّل رفيق المغترب</a>
