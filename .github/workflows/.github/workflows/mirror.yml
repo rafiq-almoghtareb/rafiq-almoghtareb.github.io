@@ -1,0 +1,21 @@
+name: mirror-apk
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy release APK into the site
+        run: |
+          curl -fL -o rafiq-almoghtareb.apk "https://github.com/${{ github.repository }}/releases/download/v1.12/rafiq-almoghtareb.apk"
+          sha256sum rafiq-almoghtareb.apk
+          test "$(stat -c %s rafiq-almoghtareb.apk)" = "11288217"
+          test "$(sha256sum rafiq-almoghtareb.apk | cut -d' ' -f1)" = "a8a38d6fe1721503606839a5031f341a45701cfac412c164188a77086a4e6282"
+          git config user.name "rafiq-almoghtareb"
+          git config user.email "uvajo.app+rafiq@gmail.com"
+          git add rafiq-almoghtareb.apk
+          git commit -m "Add APK to site"
+          git push
